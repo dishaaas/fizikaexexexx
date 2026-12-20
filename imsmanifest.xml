@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="brusnika-longread-cmxu95g7d00cx01pl0om3tg46" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="organization">
+    <organization identifier="organization">
+      <title>Физика 7 класс. Интерактивный курс</title>
+      <item identifier="item" identifierref="resource" isvisible="true">
+        <title>Физика 7 класс. Интерактивный курс</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="resource" type="webcontent" adlcp:scormtype="sco" href="index.html">
+        <file href="index.html"/>
+        <file href="player.js"/>
+        <file href="player.css"/>
+        <file href="fonts/fonts.css"/>
+        <file href="fonts/lora-italic-cyrillic-ext.woff2"/>
+        <file href="fonts/lora-italic-cyrillic.woff2"/>
+        <file href="fonts/lora-italic-latin-ext.woff2"/>
+        <file href="fonts/lora-italic-latin.woff2"/>
+        <file href="fonts/lora-italic-vietnamese.woff2"/>
+        <file href="fonts/lora-normal-cyrillic-ext.woff2"/>
+        <file href="fonts/lora-normal-cyrillic.woff2"/>
+        <file href="fonts/lora-normal-latin-ext.woff2"/>
+        <file href="fonts/lora-normal-latin.woff2"/>
+        <file href="fonts/lora-normal-vietnamese.woff2"/>
+        <file href="fonts/playfair-display-italic-cyrillic.woff2"/>
+        <file href="fonts/playfair-display-italic-latin-ext.woff2"/>
+        <file href="fonts/playfair-display-italic-latin.woff2"/>
+        <file href="fonts/playfair-display-italic-vietnamese.woff2"/>
+        <file href="fonts/playfair-display-normal-cyrillic.woff2"/>
+        <file href="fonts/playfair-display-normal-latin-ext.woff2"/>
+        <file href="fonts/playfair-display-normal-latin.woff2"/>
+        <file href="fonts/playfair-display-normal-vietnamese.woff2"/>
+        <file href="media/1DL0mUH9cLBdKhsIVLlSZQ.jpg"/>
+        <file href="media/NMsE_IqisdO0Ek16upiX5Q.png"/>
+        <file href="media/zK3EEKCGC9inR_CXm8JRdQ.jpg"/>
+        <file href="media/i3bf3hxkxDC4VXyw_hevOQ.jpg"/>
+        <file href="media/Dvq6nlOK05-O9adgCa9KDw.jpg"/>
+        <file href="media/BrbJ4rPqIPO6ZIcTCq9QmA.jpg"/>
+        <file href="media/flGakhAMGiK-oVkDdbBwZg.jpg"/>
+        <file href="media/43NxCDXk3D1T8MXjyqllQw.jpg"/>
+        <file href="media/pgA4VlBFJIEkRACHE0FMjQ.jpg"/>
+        <file href="media/wIFUxwi8nuyhtZO4T_gV4Q.jpg"/>
+        <file href="media/1TNJbs6_k8w0xYsb6_uEmQ.jpg"/>
+        <file href="media/M6euEsanHgGK7m0uFFp8sg.jpg"/>
+        <file href="media/RozUrM_EyJhn46eS0w9w8g.jpg"/>
+        <file href="media/bxXAja6c5WxA_TGqhm5KWg.jpg"/>
+        <file href="media/VPoc_-BQdbbdNERSXMbpWA.jpg"/>
+        <file href="media/DgOodJ_SvMpA3YmANMKcOg.jpg"/>
+        <file href="media/SbKDQD_Jmj-SzWDybMH3rw.jpg"/>
+        <file href="media/-_B4IGxBl9QPWLLuvQyNYg.jpg"/>
+        <file href="media/03Fq9s01Lyct7SJi0ljg6A.jpg"/>
+        <file href="media/y0FDL1aA_aPDWhb_smZ7BQ.jpg"/>
+        <file href="media/yctAqNburN8GsPFW9xD1GA.jpg"/>
+        <file href="media/e0nWWwtP2PP2yJCFD5s_Ig.jpg"/>
+        <file href="media/MuGLOjRBnzlX7C_dVG0mAg.jpg"/>
+        <file href="media/9Oj4iZJt7xmPC_iU_BORAA.jpg"/>
+        <file href="media/gaZ7O46SZ3OQNHNlUKtYFA.jpg"/>
+        <file href="media/3WshZfBWVfcjbmGYAeXf2g.jpg"/>
+        <file href="media/l4-e8SE9Kk2yUNGQzRXCbA.jpg"/>
+        <file href="media/G-WKAG6PUFirAOwx0m3zwA.jpg"/>
+        <file href="media/ij63PhndyCTjdEJK1prSNA.jpg"/>
+        <file href="media/hIXRvCqS-Rz3XUGUTt3Peg.jpg"/>
+        <file href="media/oLRBU0OnvZfHLj8bfaHz3g.jpg"/>
+        <file href="media/YLqX-eqKirqbZ8nFOD9Glw.jpg"/>
+        <file href="media/mPec7WzptsNyXZSM8n3OLw.jpg"/>
+        <file href="media/HcBvdZN0RgtExpO_6l1fVQ.jpg"/>
+        <file href="media/IREH1LSNB1S2YKdzzbNNDA.jpg"/>
+        <file href="media/joye8S64_9_DBIqjsDydjA.jpg"/>
+        <file href="media/hB4ngBNC_jXIqzgJ16O67Q.jpg"/>
+        <file href="media/V_nF-FG_FAG7s7k0LmqOrQ.jpg"/>
+        <file href="media/i42chdZbMpZwP9EA4Wbc8Q.jpg"/>
+        <file href="media/pjtPNXMrMYkPjENX5m9g6Q.jpg"/>
+        <file href="media/xwR_ebrztHJlPNzGRaOs3Q.jpg"/>
+        <file href="media/1fK-EQDFjbwEzTy0hd9otA.jpg"/>
+        <file href="media/njaHlMKVIJ6w9wNZDfn1pA.jpg"/>
+        <file href="media/IGogrUd09yEI6G5lN_Driw.jpg"/>
+        <file href="media/ZGMoj4hTdiPvd6SkAcFf4Q.jpg"/>
+        <file href="media/1heNT65TeNTM4YYfmwJrqA.jpg"/>
+        <file href="media/eJaaO1MonHRNZSrjP1VXpw.jpg"/>
+        <file href="media/OmMeClhsffTyam6TCQhq9A.jpg"/>
+        <file href="media/SxqvrACWI5KW82ZrA6wYyQ.jpg"/>
+        <file href="media/QhBvBIUJdNqSbwAUPu26OA.jpg"/>
+        <file href="media/W5p-o1o2bkPYkXC6pdQprQ.jpg"/>
+        <file href="media/Wt-UixbTFCNKsvjYvghXFQ.jpg"/>
+        <file href="media/8kswABZoUcIf4fSKDa4Msg.jpg"/>
+        <file href="media/77IuSNYl5DWMd5dU04BRQA.jpg"/>
+        <file href="media/2eNTmY0biswdNzVDPFv9dg.jpg"/>
+        <file href="media/Kj--aD7AayZIBNPSLeNr9w.jpg"/>
+        <file href="media/YHZxLDbPLu9rgBmu31TVWg.jpg"/>
+        <file href="media/39krFI4Z6DFfKJaG4rbo1A.jpg"/>
+        <file href="media/sgY9dAazW0SwLLkmSKmR_w.jpg"/>
+        <file href="media/BS4ucrgdYlkM_VBaDRHlnw.jpg"/>
+        <file href="media/KSYfa0eOrTFOl-XywZVJGQ.jpg"/>
+        <file href="media/ZDwUBd2DSA91riQ5c2uLUQ.jpg"/>
+        <file href="media/tMgsle2O83d6Ghk95yfutA.jpg"/>
+        <file href="media/X75SyIICul9TDr_AztpV1A.jpg"/>
+        <file href="media/xQ3HrQ4H1AnyPB2eNqyeUQ.jpg"/>
+        <file href="media/3RsyvaLUmHNiEhElz-35WA.jpg"/>
+        <file href="media/tF9SMV2Y763OsxFHCWZdgQ.jpg"/>
+        <file href="media/0lrJSt96ICVOPIeUTxPGAA.jpg"/>
+        <file href="media/cQPVEyEIAH2fXG6GDqpmvQ.jpg"/>
+        <file href="media/3jIqproHRx6aFbfvWZkfyQ.jpg"/>
+        <file href="media/IsYhwnz1o0MFYEmuDNWGSw.jpg"/>
+        <file href="media/MhyX5COxdW9GwYjdgNVxxg.jpg"/>
+        <file href="media/98o_X2TObYAslgOvGxUxDg.jpg"/>
+        <file href="media/cQeWIRzbvBf_g_Xj5dH3Nw.jpg"/>
+        <file href="media/ZY5vpjVVbVlr8bLFhYjXrg.jpg"/>
+        <file href="media/iXtSZLGoMw26n9BE-9oxcA.jpg"/>
+        <file href="media/9oKHxyPvHVhr7S13oOPm8A.jpg"/>
+        <file href="media/KllC1FLSJXgNy5wsDW5kXw.png"/>
+        <file href="media/aID9a2XLpT6pbiEb4FaATg.jpg"/>
+        <file href="media/R_bo_m-Q7uuoeO1knL4UwQ.jpg"/>
+        <file href="media/SpUy_35kfpbahpeZUeBZTw.jpg"/>
+        <file href="media/JdD9ZMx2EMJYUhrQiZUgQA.jpg"/>
+        <file href="media/xKOOw9RB-7Z9DIUBDTt0tQ.jpg"/>
+        <file href="media/kWC9fhpMsl863IdiCGdBGg.jpg"/>
+        <file href="media/HFJWPXdlmRUlHbhqnX2jBw.jpg"/>
+        <file href="media/EpSYKN_ffhWvyoMQSyYwIg.jpg"/>
+        <file href="media/TcW-1lWDt38dMZXldWRFzQ.jpg"/>
+        <file href="media/d38QYmjzwLAvNYUf523pjA.jpg"/>
+        <file href="media/7oBxBO1w905bbLiSYp2rMA.jpg"/>
+        <file href="media/onr1OyWiVh5iYeXNuIHvZQ.jpg"/>
+        <file href="media/5RgCIceN7Tgq0bhww_WqYA.jpg"/>
+        <file href="media/QJvjdaSyyo3vsVuhmy5BQQ.jpg"/>
+        <file href="media/66-AMCMgaVK-25WPAx9YDg.jpg"/>
+        <file href="media/QS6otnbsmkUdCLCgQqOAVA.jpg"/>
+        <file href="media/JZL83k-i-xqU6VDfKHDghw.jpg"/>
+        <file href="media/V1KKsxbssChGYbtXy1kbnQ.jpg"/>
+        <file href="media/HxUA9p68cL2dz_K_ANHYJw.jpg"/>
+        <file href="media/bzTIA_1LWFjcVI5uccoBCQ.jpg"/>
+        <file href="media/1gyYGmdmyVPpdpnaxPug0g.jpg"/>
+    </resource>
+  </resources>
+</manifest>
